@@ -20,7 +20,7 @@ Windows (PowerShell):
 irm https://github.com/nouchix/ktos/releases/latest/download/install.ps1 | iex
 ```
 
-The script installs `ktos-mcp` only if its SHA-256 matches the release's `SHA256SUMS.txt`. If you prefer not to run a script, download the archive for your system, `ktos-<version>-<system>`. It also holds the manual, the examples and the list of tools. The release has .deb, .rpm, snap, Homebrew, Helm, Python and npm packages too.
+The script installs `ktos-mcp` only if its SHA-256 matches the release's `SHA256SUMS.txt`. If you prefer not to run a script, download the archive for your system, `ktos-<version>-<system>`. It also holds the manual, the examples and the list of tools. The release has .deb, .rpm, snap, Homebrew, Helm, Python and npm packages too. The Helm chart needs our container image, which is not public yet: write to support@nouchix.com for access.
 
 macOS and Windows may warn that the program is not signed by a known developer. The programs do not carry an Apple or Microsoft signature today.
 
