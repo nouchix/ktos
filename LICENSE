@@ -1,0 +1,304 @@
+KTOS SOFTWARE LICENSE AGREEMENT
+Version 4.1
+
+Copyright (c) 2024-2026 SOUHIMBOU DOH KONE LLC. All rights reserved.
+Exclusively licensed to SecRed Knowledge Inc., doing business as NouchiX.
+Patent pending: U.S. Patent Application No. 19/934,209.
+
+This Agreement is the end user license agreement (EULA) for the Software. It is
+between SecRed Knowledge Inc. doing business as NouchiX ("NouchiX", "we") and
+the person or organization that installs or uses the Software ("you"). By
+installing or using the Software you accept it. If you accept for an
+organization, you confirm that you may do so. If you do not accept, do not
+install or use the Software.
+
+This version replaces version 4.0 for the releases that carry it. If you have a
+signed agreement with us, that agreement prevails where the two conflict.
+
+
+1. DEFINITIONS
+
+1.1  "Software" means the KTOS programs (ktos-mcp, ktos-aiscan and
+     ktos-enforce), their packages, container images, client libraries and
+     documentation, and the updates we provide.
+1.2  "License Key" means a signed key that we issue and that names a tier and an
+     end date.
+1.3  "Community Tools" means the tools that the Software runs without a License
+     Key. "Paid Tools" means the tools that it runs only with one.
+1.4  "Order" means a purchase through our checkout, or a quote, order form or
+     contract that we accepted.
+1.5  "U.S. Customer" means an organization formed under the laws of the United
+     States or of a U.S. state or territory, a U.S. federal, state, local or
+     tribal government body, or a person located in the United States.
+1.6  "Controlled Information" means classified information, Controlled
+     Unclassified Information (CUI), technical data controlled under the ITAR or
+     the EAR, and any other information that a law, regulation or government
+     contract forbids you to share with us.
+1.7  "NouchiX Parties" means SecRed Knowledge Inc., SOUHIMBOU DOH KONE LLC, and
+     their owners, directors, officers, employees and contractors.
+
+
+2. COMMUNITY USE (NO FEE)
+
+2.1  If you are a U.S. Customer, we grant you a non-exclusive, non-transferable,
+     royalty-free license to install and run the Software and to use the
+     Community Tools for any lawful purpose that this Agreement allows,
+     including commercial and government use.
+2.2  You may give other U.S. Customers unmodified copies of a release, free of
+     charge, together with this Agreement and the third-party notices.
+
+
+3. PAID USE
+
+3.1  If you are a U.S. Customer, then while your License Key is valid we grant
+     you a non-exclusive, non-transferable license to use the Paid Tools of the
+     tier in your Order for your internal business purposes. A consultant or
+     service provider may use them for you on your behalf. You are responsible
+     for what they do with the Software.
+3.2  License Keys are not tied to a machine. You may use yours on the systems
+     that you own or control, within the limits stated in your Order.
+3.3  Keep your License Key confidential. Do not publish, share or resell it.
+     Tell us promptly if it is lost or misused.
+3.4  A subscription key works until the end of the period you paid for plus the
+     grace period encoded in the key. After that the Software continues with the
+     Community Tools. Your data stays with you.
+3.5  Fees, renewal, cancellation and refunds are as stated in your Order.
+3.6  We may stop renewing or may revoke a License Key if fees are overdue, if
+     you break Section 4 or 10, or if the law requires it. Where the law and the
+     circumstances allow, we tell you first.
+
+
+4. RESTRICTIONS
+
+You may not, and may not help others to:
+  (a) bypass, disable or forge license checks or License Keys;
+  (b) modify the Software or create derivative works of it, or reverse
+      engineer, decompile or disassemble it, except where the law permits this
+      regardless of this restriction;
+  (c) sell, rent or sublicense the Software, or offer it to third parties as a
+      hosted or managed service, without a written agreement with us;
+  (d) remove copyright, patent or license notices;
+  (e) use the Software to scan, test or change systems without the permission of
+      their owner, or otherwise unlawfully;
+  (f) present the Software, or its output, as our certification or approval, or
+      as that of any government body or assessor;
+  (g) use the Software to attack, gain unauthorized access to or disrupt
+      systems, to track or spy on people unlawfully, or in the design,
+      targeting or operation of weapons; or
+  (h) rely on the Software where its failure could directly cause death,
+      injury or serious physical or environmental damage, such as controlling
+      aircraft, medical devices, vehicles or nuclear facilities.
+
+The Software is a defensive tool. It is made to protect and assess systems that
+you own or are authorized to assess.
+
+Section 4(b) does not restrict security research done under our security policy
+(SECURITY.md).
+
+
+5. CONTROLLED INFORMATION
+
+5.1  Do not send us Controlled Information in any form: not by email, support
+     request, screenshot, log, bug report, demo, meeting or file transfer.
+     Remove it before you ask us for help.
+5.2  We do not ask for Controlled Information and do not agree to receive it. If
+     you send it anyway, tell us at once at security@nouchix.com, without
+     repeating the information. You are responsible for the reports, notices and
+     clean-up costs that follow. We may isolate it, delete it, and report it to
+     the authority concerned.
+5.3  Our demo websites and hosted demo services are for sample data only.
+5.4  You decide which of your own systems may run the Software. If they hold
+     Controlled Information, you are responsible for any approval you need and
+     for keeping the Software's output under the same protection.
+5.5  This Agreement gives no one at NouchiX access to your systems, your
+     facilities or Controlled Information, and nothing in it depends on any
+     person's security clearance. Work that needs such access requires a
+     separate signed contract and the government approvals that apply.
+
+
+6. OWNERSHIP
+
+6.1  The Software is licensed, not sold. We and our licensors keep all rights in
+     it that this Agreement does not grant, including patents, trade secrets and
+     the names KTOS, KHEPRA, AdinKhepra, SouHimBou, NouchiX and SEKHEM.
+6.2  You own your data and the reports, evidence and other output that the
+     Software produces from it.
+6.3  If you send us suggestions, we may use them without obligation. Send only
+     what is yours to share. Do not send anything that belongs to your employer,
+     your customer or a government body without their permission.
+
+
+7. THIRD-PARTY SOFTWARE
+
+The Software contains open-source components under their own licenses, listed in
+THIRD_PARTY_NOTICES.txt. Those licenses govern those components, and nothing in
+this Agreement limits the rights they give you.
+
+
+8. DATA AND NETWORK USE
+
+8.1  The Software runs on your systems. It does not send us your files, scan
+     results, evidence or prompts.
+8.2  With a subscription key, the Software contacts our license server when the
+     key is close to its end. It sends the License Key and a random install ID.
+     You can turn this off (KTOS_LICENSE_REFRESH=off) and install keys by file.
+     Keys are checked offline, so the Software works on isolated networks.
+8.3  Some tools contact services or systems that you choose or configure, or
+     public data sources. Their operators' terms apply to that use.
+
+
+9. U.S. GOVERNMENT USERS
+
+9.1  The Software is commercial computer software and commercial computer
+     software documentation developed exclusively at private expense. Under FAR
+     12.212 and DFARS 227.7202, the Government obtains only the rights stated in
+     this Agreement.
+9.2  Nothing in this Agreement limits a right that the U.S. Government already
+     holds by law or under a signed written instrument.
+9.3  For a U.S. federal government body, Sections 13 (Your Responsibility for
+     Claims), 15.3 to 15.5 (law, courts and time limits) and any automatic
+     renewal apply only as far as federal law allows. Federal law governs, and
+     disputes follow the Contract Disputes Act where it applies. For a state,
+     local or tribal government body, those terms apply only as far as the law
+     that governs that body allows.
+9.4  This Agreement does not cover software or data that we may develop under a
+     government contract, grant or other funding agreement. That agreement
+     states the rights in it.
+
+
+10. EXPORT AND SANCTIONS
+
+10.1 The Software contains encryption and is subject to the U.S. Export
+     Administration Regulations. You may not export, re-export or transfer it in
+     violation of U.S. law.
+10.2 You confirm that you are not on a U.S. Government list of restricted or
+     sanctioned parties, not owned or controlled by a party that is, and not
+     located in a country or region under a U.S. embargo. You will not give the
+     Software to anyone who is.
+10.3 We offer the Software, License Keys and support only to U.S. Customers.
+     Before you use it outside the United States, ask us in writing. You are
+     responsible for complying with export law in that use.
+
+
+11. INDEPENDENCE
+
+11.1 NouchiX is a private, independent company. SecRed Knowledge Inc. is the
+     only party that owes you anything under this Agreement.
+11.2 The Software is not made, sponsored, endorsed or supported by any
+     government body, or by any other employer, client or business partner of a
+     person who owns or works for NouchiX. None of them is a party to this
+     Agreement or responsible for it.
+11.3 What people at NouchiX say or write about the Software is said for NouchiX
+     only. Contact them about it only at the NouchiX addresses below.
+11.4 References to STIG, NIST, CMMC, NSA, DISA, FIPS and other public standards
+     or bodies describe the subject matter. They do not mean that the body
+     concerned has reviewed, approved or validated the Software.
+
+
+12. NO WARRANTY, AND WHAT YOU REMAIN RESPONSIBLE FOR
+
+12.1 THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE". TO THE EXTENT THE LAW
+     ALLOWS, WE AND OUR LICENSORS DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED,
+     INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND
+     NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE SOFTWARE FINDS EVERY WEAKNESS,
+     THAT ITS RESULTS ARE COMPLETE OR FREE OF ERRORS, THAT IT PREVENTS EVERY
+     ATTACK, OR THAT USING IT MAKES YOU COMPLIANT WITH ANY LAW, STANDARD OR
+     CONTRACT. RELEASES MARK EACH TOOL AS REAL, PARTIAL OR IN PROGRESS. RESULTS
+     ARE NOT A CERTIFICATION, AN AUTHORIZATION OR AN ASSESSOR'S DECISION.
+12.2 You alone are responsible for what you tell the government, a customer or
+     an assessor. That includes assessment scores, affirmations, system security
+     plans, action plans and incident reports, also when you used the Software
+     to prepare them. Have a qualified person check them first.
+12.3 The Software can work with AI models and agents. Their output can be wrong.
+     You choose them, you decide what they may do, and you are responsible for
+     what they do with the Software. Review changes before you apply them to a
+     system that matters, and keep backups.
+12.4 The Software and our documentation are not legal, audit or compliance
+     advice.
+12.5 Support and updates are included only as stated in your Order.
+
+
+13. YOUR RESPONSIBILITY FOR CLAIMS
+
+If you are an organization, you will defend the NouchiX Parties against claims
+by third parties, including government investigations, and pay the resulting
+damages, fines and reasonable legal costs, to the extent that they arise from:
+  (a) your use of the Software in breach of Section 4, 5 or 10;
+  (b) your data or systems, or actions of AI agents that you run; or
+  (c) your statements to a government body, customer or assessor.
+
+This does not apply to the extent that we caused the claim by our own breach,
+gross negligence or willful misconduct. We tell you promptly about a claim and
+let you lead the defense. You may not settle in a way that admits fault for a
+NouchiX Party or costs it money without its written consent.
+
+
+14. LIMIT OF LIABILITY
+
+14.1 TO THE EXTENT THE LAW ALLOWS, THE NOUCHIX PARTIES ARE NOT LIABLE FOR
+     INDIRECT, SPECIAL, INCIDENTAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR
+     LOST PROFITS, DATA, CONTRACTS OR BUSINESS, EVEN IF WE KNEW THEY COULD
+     OCCUR.
+14.2 THE TOTAL LIABILITY OF THE NOUCHIX PARTIES TOGETHER IS LIMITED TO THE FEES
+     YOU PAID US FOR THE SOFTWARE IN THE 12 MONTHS BEFORE THE CLAIM AROSE, OR
+     US$100 IF YOU PAID NONE.
+14.3 You may bring a claim about the Software only against SecRed Knowledge Inc.
+     TO THE EXTENT THE LAW ALLOWS, NO OWNER, DIRECTOR, OFFICER, EMPLOYEE OR
+     CONTRACTOR OF THE NOUCHIX PARTIES IS PERSONALLY LIABLE UNDER THIS
+     AGREEMENT.
+14.4 These limits apply to every kind of claim, including contract, negligence
+     and strict liability. They do not limit liability that the law does not
+     allow to be limited, such as liability for fraud.
+14.5 The fees reflect this division of risk.
+
+
+15. TERM AND DISPUTES
+
+15.1 This Agreement applies for as long as you use the Software. It ends
+     automatically if you break Section 4 or 10, if you send us Controlled
+     Information on purpose, or if you start a lawsuit claiming that the
+     Software infringes a patent. It also ends if you break another term and do
+     not correct it within 30 days of our notice.
+15.2 When it ends, stop using the Software and delete your copies. Sections 4 to
+     6 and 9 to 16 continue.
+15.3 The laws of the State of Delaware, USA, govern this Agreement, without
+     regard to its conflict-of-laws rules. The United Nations Convention on
+     Contracts for the International Sale of Goods does not apply.
+15.4 Before starting a lawsuit, each of us will write to the other and try for
+     30 days to settle the matter. Lawsuits may then be brought only in the
+     state or federal courts in Delaware, and both of us accept those courts.
+     Either of us may ask any court for an urgent order to protect intellectual
+     property or confidential information.
+15.5 To the extent the law allows, a claim must be started within one year after
+     it arose, and BOTH OF US GIVE UP THE RIGHT TO A JURY TRIAL.
+
+
+16. GENERAL
+
+16.1 This Agreement and your Order are the whole agreement about the Software.
+     Terms in your purchase order or supplier portal do not apply unless we
+     accept them in a signed document.
+16.2 If a term cannot be enforced, the rest stays in effect. If one of us does
+     not enforce a term, that is not a waiver.
+16.3 You may not transfer this Agreement without our written consent, except to
+     a successor that is a U.S. Customer and takes over your whole business. We
+     may transfer it to an affiliate or to a successor.
+16.4 A new version of this Agreement applies to the releases that carry it.
+16.5 We are independent contractors. This Agreement creates no partnership,
+     employment or agency. The NouchiX Parties may rely on Sections 13 and 14.
+     No one else has rights under this Agreement.
+16.6 Neither of us is responsible for delay caused by events outside its
+     reasonable control. This does not excuse payment.
+16.7 Neither of us may use the other's name or logo in publicity without written
+     permission.
+16.8 The Software is offered for business, government and educational use, not
+     for personal or household use.
+16.9 Send legal notices to support@nouchix.com with the subject "Legal notice".
+     We send ours to the email address in your Order.
+
+
+CONTACT
+
+Licenses and sales:   sales@nouchix.com
+Support:              support@nouchix.com
+Security reports:     security@nouchix.com
